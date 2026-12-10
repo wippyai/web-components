@@ -9,8 +9,8 @@ entries:
       title: ECharts Web Component
       description: |
         Provides the <wippy-echarts> custom element. Drop into any app via
-        `ns.dependency`, wire the `server` requirement to your gateway, and
-        consumers call loadByTagName('wippy-echarts') to register the tag lazily.
+        `ns.dependency`, and consumers call loadByTagName('wippy-echarts') to
+        register the tag lazily. The `server` requirement defaults to `app:gateway`.
 
         Renders ECharts 6.1 charts from a JSON option; the engine loads on first render.
         Text, axes, borders and categorical colors follow the host CSS.
@@ -19,7 +19,9 @@ entries:
   - name: server
     kind: ns.requirement
     meta:
-      description: The http.service entry that hosts this module's static bundle, typically your app's gateway.
+      value_kind: http.service
+      description: The http.service entry that hosts this module's static bundle. Defaults to app:gateway; set it only if your app's http.service entry has a different id.
+    default: app:gateway
     targets:
       - entry: wippy-swiss.echarts:static
         path: .meta.server

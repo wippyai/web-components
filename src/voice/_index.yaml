@@ -18,7 +18,9 @@ entries:
   - name: server
     kind: ns.requirement
     meta:
-      description: HTTP server for static file serving — typically your app's gateway.
+      value_kind: http.service
+      description: The http.service entry that serves this module's static files. Defaults to app:gateway; set it only if your app's http.service entry has a different id.
+    default: app:gateway
     targets:
       - entry: wippy-swiss.voice:static
         path: .meta.server

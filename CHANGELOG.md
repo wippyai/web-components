@@ -5,6 +5,15 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.3.1](https://github.com/wippyai/web-components/compare/v0.3.0...v0.3.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* default the server requirement to app:gateway ([a39a818](https://github.com/wippyai/web-components/commit/a39a818165b23f317499207b20553e094385a4b9))
+* default the server requirement to app:gateway ([5f0d6f2](https://github.com/wippyai/web-components/commit/5f0d6f2f4477fad4ab7c1488c62e923492c38895))
+* **voice:** declare value kinds for router and env_storage ([93ebadd](https://github.com/wippyai/web-components/commit/93ebadd8027173b9cf7acd356b39b5e46b757f0d))
+
 ## [0.3.0](https://github.com/wippyai/web-components/compare/v0.2.0...v0.3.0) (2026-11-27)
 
 

@@ -42,6 +42,8 @@ Needs three API endpoints wired to an authenticated router:
       value: app.env:store
 ```
 
+`server` defaults to `app:gateway`. Pass it only when your app's `http.service` entry has a different id.
+
 ## Environment variables
 
 Configure via the `env_storage` requirement:

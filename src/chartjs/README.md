@@ -68,3 +68,5 @@ el.addEventListener('chart-click', (e) => {
     - name: server
       value: app:gateway
 ```
+
+`server` defaults to `app:gateway`. Pass it only when your app's `http.service` entry has a different id.

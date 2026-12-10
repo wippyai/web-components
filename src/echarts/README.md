@@ -195,6 +195,8 @@ el.addEventListener('chart-click', (e) => {
       value: app:gateway
 ```
 
+`server` defaults to `app:gateway`. Pass it only when your app's `http.service` entry has a different id.
+
 ## Development
 
 From `src/echarts/frontend`, run `pnpm install`, `pnpm run build`, `pnpm run lint`, `pnpm run typecheck` and `pnpm run test`. The build writes to `../public`, which the module embeds as `public_files`.

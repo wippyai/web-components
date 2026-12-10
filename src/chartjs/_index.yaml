@@ -9,9 +9,9 @@ entries:
       title: Chart.js Web Component
       description: |
         Provides the <wippy-chartjs> custom element. Drop into any app via
-        `ns.dependency`, wire the `server` requirement to your gateway, and
-        the tag auto-registers on the next start — no copy-paste, no per-app
-        setup.
+        `ns.dependency` and the tag auto-registers on the next start — no
+        copy-paste, no per-app setup. The `server` requirement defaults to
+        `app:gateway`.
 
         Renders any Chart.js v4 chart type — line, bar, doughnut, pie, radar,
         polarArea, scatter, bubble — from a single tag. Auto-fills dataset
@@ -22,7 +22,9 @@ entries:
   - name: server
     kind: ns.requirement
     meta:
-      description: The http.service entry that hosts this module's static bundle — typically your app's gateway.
+      value_kind: http.service
+      description: The http.service entry that hosts this module's static bundle. Defaults to app:gateway; set it only if your app's http.service entry has a different id.
+    default: app:gateway
     targets:
       - entry: wippy-swiss.chartjs:static
         path: .meta.server

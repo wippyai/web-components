@@ -68,3 +68,5 @@ This is **bold**, *italic*, and a [link](https://example.com)." />
     - name: server
       value: app:gateway
 ```
+
+`server` defaults to `app:gateway`. Pass it only when your app's `http.service` entry has a different id.
